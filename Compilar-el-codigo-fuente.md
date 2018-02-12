@@ -6,6 +6,23 @@ Para trabajar con el código fuente de la librería de factura electrónica debe
 * Java >= 6
 * Maven
 
+_**Dado que el dueño del proyecto no ha podido (creemos que por falta de tiempo) subir actualizaciones al repositorio central de maven, aquí se proporciona la forma de agregar el proyecto a partir de una tag, release o git hash: Al archivo pom.xml le debes agregar el repositorio de jitpack y posteriormente agregar la dependencia desde github.**_
+```
+    <repositories>
+        <repository>
+            <id>jitpack.io</id>
+            <url>https://jitpack.io</url>
+        </repository>
+    </repositories>
+    ...
+        <dependency>
+            <groupId>com.github.bigdata-mx</groupId>
+            <artifactId>factura-electronica</artifactId>
+            <version>xxx</version><!--La versión puede ser un TAG, RELEASE o GIT SHORT HASH-->
+        </dependency>
+    
+```
+
 ### Obtener el código fuente
 Existen dos opciones A) clonar el repositorio utilizando git para explorar el código fuente.
 
