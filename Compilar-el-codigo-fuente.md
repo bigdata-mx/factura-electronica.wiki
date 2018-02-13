@@ -18,7 +18,7 @@ _**Dado que el dueño del proyecto no ha podido (creemos que por falta de tiempo
         <dependency>
             <groupId>com.github.bigdata-mx</groupId>
             <artifactId>factura-electronica</artifactId>
-            <version>xxx</version><!--La versión puede ser un TAG, RELEASE o GIT SHORT HASH-->
+            <version>306e865</version><!--La versión puede ser un TAG, RELEASE o GIT SHORT HASH-->
         </dependency>
     
 ```
